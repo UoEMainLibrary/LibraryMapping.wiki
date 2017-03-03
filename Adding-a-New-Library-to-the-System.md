@@ -2,7 +2,7 @@ the new library's classification with the appropriate fields:
 
 ### Data Base Changes
 
-`rails g migration name_for_migration` see other classifications for examples
+`rails g migration name_for_migration` filename without .rb see other classifications for examples
 
 Run `rake db:seed`
 
