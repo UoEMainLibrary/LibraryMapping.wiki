@@ -10,6 +10,8 @@ Run `rake db:seed`
 
 ### Code Changes
 
+Add to app/models the Library Section to be added
+
 **admin.js** Add the new classification to the dropdown statement to load the correct form 
 
 Define the canvas size of the library, according to the ratio of the floor plan 
