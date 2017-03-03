@@ -20,6 +20,8 @@ Add box_size and floors to libraries_data object
 
 **map_display/map.html.erb** Add library to navigation
 
+**admin/index.html.erb** Add link to Library in linkblock row
+
 
 ### Add canvas details of new library 
 Get the architectural plans of the library’s floors and add them as PNG overlays in public/asset the filename convention overlay_library_floor.png
